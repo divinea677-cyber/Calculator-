@@ -1,0 +1,110 @@
+/* RESET & LAYOUT */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #0F172A; /* Deep slate background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* CALCULATOR OUTER SHELL */
+.calculator-container {
+    width: 100%;
+    max-width: 360px;
+    background-color: #1E293B; /* Slightly lighter slate */
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+/* SCREEN CONTAINER */
+.calculator-screen {
+    background-color: #0F172A;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: right;
+    margin-bottom: 24px;
+    min-height: 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    word-wrap: break-word;
+    word-break: break-all;
+}
+
+.previous-operand {
+    color: #64748B;
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    min-height: 24px;
+}
+
+.current-operand {
+    color: #FFFFFF;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+/* BUTTONS GRID SYSTEM */
+.calculator-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    border: none;
+    background-color: #334155;
+    color: #F8FAFC;
+    font-size: 1.4rem;
+    font-weight: 600;
+    padding: 18px 0;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.btn:hover {
+    background-color: #475569;
+}
+
+/* BUTTON COLOR VARIATIONS */
+.btn-action {
+    background-color: #475569;
+    color: #F8FAFC;
+}
+
+.btn-action:hover {
+    background-color: #64748B;
+}
+
+.btn-operator {
+    background-color: #3B82F6; /* Modern Blue */
+    color: #FFFFFF;
+}
+
+.btn-operator:hover {
+    background-color: #2563EB;
+}
+
+.btn-equals {
+    background-color: #10B981; /* Vibrant Mint/Green */
+    color: #FFFFFF;
+    grid-column: span 2; /* Forces the equals button to stretch across 2 spaces */
+}
+
+.btn-equals:hover {
+    background-color: #059669;
+}
